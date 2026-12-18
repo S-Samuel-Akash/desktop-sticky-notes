@@ -6,4 +6,4 @@ A frameless, transparent Windows desktop sticky notes app built with PyQt6 and W
 ![Desktop Sticky Notes Screenshot](screenshot.png)
 
 ## Demo Video
-<video src="demo.webm" controls width="100%"></video>
+[demo .mp4-edited.webm](https://github.com/user-attachments/assets/e0c1a1ef-91c2-4f7b-b4f8-7c21cd374f25)
